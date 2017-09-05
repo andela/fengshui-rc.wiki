@@ -1,5 +1,3 @@
-## Branch Naming Convention
-
 ```<story type>/<story id>/<3-4 word story description>```  
 
 ## Example  
